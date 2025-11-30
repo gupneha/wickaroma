@@ -1,0 +1,49 @@
+.main {
+    position: fixed;
+}
+
+.wrapper {
+    width: 100vw;
+    padding: 8px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    
+}
+
+.top-wrapper {
+    background-color: #000;
+    justify-content: center;
+}
+
+.logo-wrapper {
+    background-color: #fff;
+    justify-content: space-between;
+}
+
+.top-text {
+    color: #c7c7c7;
+    font-size: 12px;
+    text-align: center;
+    align-self: center;
+    letter-spacing: 2px;
+    margin: 0px 10px;
+}
+
+.top-text-yellow {
+  color: #EDC000;
+  text-decoration: underline;
+}
+
+.logo-text {
+    color: #000;
+    font-size: 26px;
+    text-align: center;
+    align-self: center;
+    letter-spacing: 2px;
+    padding: 10px;
+}
+
+.cart-icon {
+    
+}
